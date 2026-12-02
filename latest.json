@@ -1,10 +1,11 @@
 {
-    "version":  "0.10.10",
-    "versionCode":  21,
-    "url":  "https://github.com/TimurNazmutdinov/calendar-data-apk/releases/tag/v0.10.10",
-    "apkUrl":  "https://github.com/TimurNazmutdinov/calendar-data-apk/releases/download/v0.10.10/SmartCalendar-0.10.10.apk",
-    "size":  32839288,
+    "version":  "0.10.11",
+    "versionCode":  22,
+    "url":  "https://github.com/TimurNazmutdinov/calendar-data-apk/releases/tag/v0.10.11",
+    "apkUrl":  "https://github.com/TimurNazmutdinov/calendar-data-apk/releases/download/v0.10.11/SmartCalendar-0.10.11.apk",
+    "size":  32839696,
     "notes":  [
-                  "Иконка: медаль чуть ниже относительно рамки."
+                  "Список целей: порядок не меняется при отметке.",
+                  "Нижняя панель: открытая вкладка отмечена линией сверху."
               ]
 }
