@@ -1,10 +1,11 @@
 {
-    "version":  "0.10.12",
-    "versionCode":  23,
-    "url":  "https://github.com/TimurNazmutdinov/calendar-data-apk/releases/tag/v0.10.12",
-    "apkUrl":  "https://github.com/TimurNazmutdinov/calendar-data-apk/releases/download/v0.10.12/SmartCalendar-0.10.12.apk",
-    "size":  32839740,
+    "version":  "0.10.13",
+    "versionCode":  24,
+    "url":  "https://github.com/TimurNazmutdinov/calendar-data-apk/releases/tag/v0.10.13",
+    "apkUrl":  "https://github.com/TimurNazmutdinov/calendar-data-apk/releases/download/v0.10.13/SmartCalendar-0.10.13.apk",
+    "size":  32841456,
     "notes":  [
-                  "Нижняя панель: исправлена линия у открытой вкладки."
+                  "Свайп влево-вправо стал надёжнее в календаре цели.",
+                  "Свайп добавлен в «Год» цели, общий календарь (месяц и неделя) и итоги месяца."
               ]
 }
