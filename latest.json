@@ -1,10 +1,11 @@
 {
-    "version":  "0.10.15",
-    "versionCode":  26,
-    "url":  "https://github.com/TimurNazmutdinov/calendar-data-apk/releases/tag/v0.10.15",
-    "apkUrl":  "https://github.com/TimurNazmutdinov/calendar-data-apk/releases/download/v0.10.15/SmartCalendar-0.10.15.apk",
-    "size":  32903672,
+    "version":  "0.10.16",
+    "versionCode":  27,
+    "url":  "https://github.com/TimurNazmutdinov/calendar-data-apk/releases/tag/v0.10.16",
+    "apkUrl":  "https://github.com/TimurNazmutdinov/calendar-data-apk/releases/download/v0.10.16/SmartCalendar-0.10.16.apk",
+    "size":  32901304,
     "notes":  [
-                  "Белая схема в тёплых лимонных тонах."
+                  "Белая схема стала белой, лимонная — отдельная схема «Лимон».",
+                  "Со значка убран блик."
               ]
 }
