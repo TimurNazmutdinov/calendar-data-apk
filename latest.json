@@ -1,10 +1,10 @@
 {
-    "version":  "0.10.14",
-    "versionCode":  25,
-    "url":  "https://github.com/TimurNazmutdinov/calendar-data-apk/releases/tag/v0.10.14",
-    "apkUrl":  "https://github.com/TimurNazmutdinov/calendar-data-apk/releases/download/v0.10.14/SmartCalendar-0.10.14.apk",
-    "size":  32903700,
+    "version":  "0.10.15",
+    "versionCode":  26,
+    "url":  "https://github.com/TimurNazmutdinov/calendar-data-apk/releases/tag/v0.10.15",
+    "apkUrl":  "https://github.com/TimurNazmutdinov/calendar-data-apk/releases/download/v0.10.15/SmartCalendar-0.10.15.apk",
+    "size":  32903672,
     "notes":  [
-                  "Новый значок: медаль с объёмом, тенью и бликом."
+                  "Белая схема в тёплых лимонных тонах."
               ]
 }
